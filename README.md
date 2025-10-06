@@ -97,13 +97,13 @@ AQI is highly correlated with PM2.5 (0.94) and PM10 (0.89) Moderate correlation 
 
 ```bash
 # 1. Clone the repository (assuming this notebook is part of a larger repository)
-git clone https://github.com/AhsanNFt/Air-Quality-Prediction.git
+git clone https://github.com/Shilpachhatani/Air-Quality-Index-AQI-Prediction.git
 
 # 2. Navigate to the project directory
 cd Air-Quality-Prediction
 
 # 3. Open the notebook
-jupyter notebook Air_Quality_Detection_Main.ipynb
+jupyter notebook Air_Quality_Detection_Dev.ipynb
 
 ```
 
@@ -114,6 +114,6 @@ Contributions are welcome! If you have any suggestions or improvements, please o
 ## 📬 Contact
 
 For questions or collaboration:
-- GitHub: AhsanNFt
-- Email: syedahsan0991@gmail.com.
+- GitHub: Shilpachhatani
+- Email: shilpachhatani669@gmail.com.
 
